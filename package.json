@@ -6,12 +6,25 @@
     "dev": "next dev --turbopack",
     "build": "next build --turbopack",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "anchor-build": "anchor build",
+    "anchor-deploy": "anchor deploy --provider.cluster devnet",
+    "setup": "npm install && anchor build"
   },
   "dependencies": {
     "react": "19.1.0",
     "react-dom": "19.1.0",
-    "next": "15.5.2"
+    "next": "15.5.2",
+    "@solana/web3.js": "^1.95.4",
+    "@solana/wallet-adapter-base": "^0.9.23",
+    "@solana/wallet-adapter-react": "^0.15.35",
+    "@solana/wallet-adapter-react-ui": "^0.9.35",
+    "@solana/wallet-adapter-wallets": "^0.19.32",
+    "@solana/spl-token": "^0.4.8",
+    "@coral-xyz/anchor": "^0.30.1",
+    "framer-motion": "^11.11.1",
+    "react-hot-toast": "^2.4.1",
+    "lucide-react": "^0.445.0"
   },
   "devDependencies": {
     "typescript": "^5",
